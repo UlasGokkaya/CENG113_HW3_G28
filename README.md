@@ -1,6 +1,6 @@
 # CENG 113 - Homework #3: Astra Academy Exploration Report
-
 **Course:** CENG 113 - Programming Basics (2025-2026 Fall) 
+
 **Project:** Data Analysis for Astra Academy of Exploration
 
 ## 📌 Project Description
