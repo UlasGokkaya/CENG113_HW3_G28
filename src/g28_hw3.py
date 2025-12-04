@@ -13,14 +13,14 @@ def clean_inventory_item(line):
     line=line.strip()
     line=line.replace("*","")
     if not line:
-       return None
+       return 
     if "|" in line:
         parts=line.split("|")
     else:
-        return None
+        return 
 
     if len(parts)!=2:
-        return None
+        return 
     
     raw_name=parts[0].strip()
 
@@ -35,7 +35,7 @@ def clean_inventory_item(line):
     try:
         weight=float(weight_str)
     except ValueError:
-        return None
+        return 
     return (clean_name,weight)
 def build_inventory(raw_lines):
     inventory=[]
@@ -48,15 +48,15 @@ def build_inventory(raw_lines):
 def clean_student_record(line):
     line=line.strip()
     if not line:
-        return None
+        return 
     
     if ";" in line:
         parts=line.split(";")
     else:
-        return None
+        return 
     
     if len(parts)!=3:
-        return None
+        return 
     #NAME PART
     raw_name=parts[0].strip()
     name_parts=raw_name.split()
@@ -72,15 +72,15 @@ def clean_student_record(line):
     #SCORE PART
     raw_score=parts[2].strip()
     if "score=" not in raw_score:
-        return None
+        return 
     score_str=raw_score.replace("score=","")
 
     try:
         score=int(score_str)
         if score<0 or score>100:
-            return None
+            return 
     except ValueError:
-        return None
+        return 
     return (name,house,score)
 
     
