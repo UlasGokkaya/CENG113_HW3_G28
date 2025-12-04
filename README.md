@@ -22,7 +22,8 @@ As per the assignment requirements, this project was implemented **without** usi
 ## 📂 File Structure
 ```text
 CENG113_HW3_G28/
-├── hw3.py             # Main Python script containing all logic
-├── inventory_data.txt     # Raw inventory data file (Input)
-├── students_data.txt      # Raw student records file (Input)
+├── src/                   # Source code and data files
+│   ├── g28_hw3.py         # Main Python script
+│   ├── inventory_data.txt # Raw inventory data file
+│   └── students_data.txt  # Raw student records file
 └── README.md              # Project documentation
