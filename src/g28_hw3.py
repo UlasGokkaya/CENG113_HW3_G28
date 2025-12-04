@@ -147,9 +147,12 @@ def compute_student_stats(students):
         avg=0
     print(f"Total number of students: {total_students}")
     print(f"Number of passed students: {passed_students}")
-    print(f"Average score of students: {avg:.2f}")
+    print(f"Average score of students: {avg:.1f}")
     if top_guy:
         print(f"Top Student | Name: {top_guy[0]} | Score: {top_guy[2]} | House: {top_guy[1]}")
+    print("="*20)
+    print("House Distribution")
+    print("="*20)
     house_list_count=[0]*len(house_list)
     for student in students:
         house=student[1]
